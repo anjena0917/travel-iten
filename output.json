@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "## 9-Day China Itinerary from Chennai (December 9th - 18th, 2025)\n\nThis itinerary focuses on a blend of culture and modern life, concentrating on Beijing and Xi'an. It can be adjusted based on your interests (e.g., more nature, shopping, food focus).  **Flights are not included** and need to be booked separately.  Remember to check visa requirements well in advance.\n\n**Day 1 (Dec 9th): Chennai to Beijing – Arrival & Hutongs Exploration**\n\n* Morning: Depart from Chennai. (Flight time approximately 6-7 hours with a potential layover).\n* Afternoon/Evening: Arrive at Beijing Capital International Airport (PEK).  Transfer to your hotel in the Hutong area.  Check in and leave your luggage.\n* Evening: Explore the charming Hutongs – traditional alleyways. Consider a rickshaw tour to get a feel for the area.  Enjoy dinner at a local restaurant, trying Peking Duck or other regional specialties.\n\n**Day 2 (Dec 10th): Imperial Grandeur – Forbidden City & Tiananmen Square**\n\n* Morning: Visit the Forbidden City, the former imperial palace. Allow ample time to explore its vast courtyards and halls.\n* Afternoon:  Explore Tiananmen Square, the world's largest public square.\n* Evening:  Optional:  Attend a Peking Opera performance for a taste of traditional Chinese arts.  Dinner at a restaurant of your choice.\n\n**Day 3 (Dec 11th):  The Great Wall & Ming Tombs**\n\n* Day Trip: Visit the Mutianyu section of the Great Wall, known for its less crowded experience and stunning scenery. Consider hiking a portion of the wall.\n* Afternoon: Visit the Ming Tombs, the burial site of several Ming Dynasty emperors.  \n* Evening: Return to Beijing, relax and enjoy dinner.\n\n**Day 4 (Dec 12th): Beijing – Temples & Parks**\n\n* Morning: Visit the Temple of Heaven, where emperors performed ceremonies to Heaven.\n* Afternoon: Explore the beautiful Beihai Park, offering stunning lake views and a peaceful atmosphere.\n* Evening:  Enjoy a traditional Chinese tea ceremony. Dinner at a restaurant specializing in dumplings or noodles.\n\n**Day 5 (Dec 13th):  High-Speed Rail to Xi'an – Terracotta Army**\n\n* Morning: Take the high-speed train from Beijing to Xi'an (approx. 5 hours). This is a comfortable and efficient way to travel.\n* Afternoon: Check into your hotel in Xi'an.\n* Late Afternoon/Evening: Visit the incredible Terracotta Army, one of the greatest archaeological discoveries of all time. Allow ample time to explore the different pits. Dinner near the Terracotta Army site or back in Xi'an.\n\n**Day 6 (Dec 14th): Xi'an – City Walls & Muslim Quarter**\n\n* Morning: Cycle or walk along the ancient City Walls of Xi'an, offering panoramic views of the city.\n* Afternoon: Explore the vibrant Muslim Quarter, a bustling area with delicious street food, mosques, and traditional architecture.\n* Evening: Enjoy a Xi'an-style dinner, trying local specialties like Biang Biang noodles.\n\n**Day 7 (Dec 15th): Xi'an – Big Wild Goose Pagoda & Shaanxi History Museum**\n\n* Morning: Visit the Big Wild Goose Pagoda, a significant Buddhist temple with a rich history.\n* Afternoon: Explore the Shaanxi History Museum, showcasing the region's extensive cultural heritage.\n* Evening:  Optional:  Enjoy a Tang Dynasty Show, featuring music, dance, and costumes from that era.\n\n\n**Day 8 (Dec 16th): Xi'an to Beijing – Departure Preparations**\n\n* Morning: Depending on your flight schedule, you might have time for some last-minute souvenir shopping or revisiting your favorite spots in Xi'an.\n* Afternoon: Take the high-speed train back to Beijing.\n* Evening: Check into your Beijing hotel (if you haven't already checked out). Prepare for your departure.\n\n**Day 9 (Dec 17th): Beijing – Departure**\n\n* Morning:  Enjoy a final Beijing breakfast.  Depending on your flight time, you may have time for some last-minute sightseeing or shopping.\n* Afternoon: Transfer to Beijing Capital International Airport (PEK) for your flight back to Chennai.\n* Evening: Depart from Beijing.\n\n\n**Note:**\n\n* This itinerary is a suggestion and can be customized to your preferences.\n* Consider purchasing a China Rail Pass if you plan on extensive train travel.\n* Book accommodations and tours in advance, especially during peak season.\n* Learn some basic Mandarin phrases – it will enhance your experience.\n* Be prepared for crowds, especially at popular tourist sites.\n* Pack comfortable walking shoes as you'll be doing a lot of walking.\n* Check the weather forecast and pack accordingly.\n\n\nEnjoy your trip to China! Remember to adapt this itinerary based on your personal preferences and available time.  Have a wonderful journey!\n"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "avgLogprobs": -0.18794605442503184
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 38,
+    "candidatesTokenCount": 1079,
+    "totalTokenCount": 1117,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 38
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1079
+      }
+    ]
+  },
+  "modelVersion": "gemini-1.5-flash-latest",
+  "responseId": "W2LSaPLSN4jpz7IP28WtuQs"
+}
